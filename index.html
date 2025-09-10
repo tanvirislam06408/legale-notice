@@ -19,6 +19,16 @@
     }
   </script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- font EB Garamond -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>
+  
+.eb-garamond-font{
+  font-family: "EB Garamond", serif;
+}
+</style>
 </head>
 <body class="max-w-11/12 mx-auto">
     <!-- header  -->
@@ -68,7 +78,7 @@
          <div class="hero bg-[url('/images/banner.png')] bg-base-200 max-w-6xl mt-20 mx-auto">
   <div class="hero-content text-center">
     <div class="space-y-5 p-9 md:p-32">
-      <h1 class="text-4xl font-bold text-white">We Provide Effective Legal Solutions</h1>
+      <h1 class="text-4xl font-bold text-white .eb-garamond-font">We Provide Effective Legal Solutions</h1>
       <p class="max-w-2xl text-white">
        There are many variations of passages of Lorem Ipsum available, but the majority <br> have suffered alteration in some form, by injected humour.
       </p>
@@ -131,7 +141,54 @@
           </div>
          </div>
       </main>
-      <!-- footer -->
-       <footer></footer>
+            <!-- footer -->
+      <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 w-full">
+  <nav>
+    <img src="./images/logo2.png" alt="">
+    <p class="text-sm w-96">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+   
+  </nav>
+   <nav>
+    <h6 class="footer-title">Useful Links</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Subscrib</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+    <div class="join">
+  <div>
+    <label class="input validator join-item">
+      <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <g
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          stroke-width="2.5"
+          fill="none"
+          stroke="currentColor"
+        >
+          <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+        </g>
+      </svg>
+      <input type="email" placeholder="mail@site.com" required />
+    </label>
+    <div class="validator-hint hidden">Enter valid email address</div>
+  </div>
+  <button class="btn btn-neutral join-item bg-last-b">Join</button>
+</div>
+  </nav>
+</footer>
 </body>
 </html>
